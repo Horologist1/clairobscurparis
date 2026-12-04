@@ -23,7 +23,7 @@ Nueve naciones no caben en un cuadro de ocho. Propongo una ronda previa de un so
 
 **Francia y España van por mitades distintas** (decidido el 4 dic 2026). Solo se enfrentan si las dos lo ganan todo, en la final. Si España gana esta noche, tiene otro combate: la semifinal contra Japón o Suecia.
 
-**Rusia es el villano** (decidido el 4 dic 2026). Gana todos sus combates salvo los que juegue contra los jugadores. Rasputín combate en persona, con Maestría 6, y trae a una bailarina de Maestría 6 que es una máquina, velocísima.
+**Rusia es el villano** (decidido el 4 dic 2026). Gana todos sus combates salvo los que juegue contra los jugadores. Rasputín combate en persona, con Maestría 6, y Anna Pávlova, también de Maestría 6, es una máquina, velocísima.
 
 **Rusia cae en la mitad de Francia.** Si las dos pasan, se cruzan en semifinales. Es propuesta mía: si prefieres a Rusia en la mitad de España, se cambian de sitio los cuartos B y D.
 
@@ -48,17 +48,17 @@ Los combates sin jugadores tienen el resultado puesto. Los de Francia y España 
 | Cuartos D | **Japón – Suecia** | Japón, por poco | Se cuenta. Igualados en titulares; el banquillo japonés es más hondo. |
 | Cuartos A | **Francia – Reino Unido** | Francia, 60/40 | Se juega. El riesgo es Elgar y, si entra, Holst. |
 | Cuartos C | **España – China** | Igualado; algo mejor España | Se juega. Lo inclina Gaudí; lo complica el sello de Wu Changshuo. |
-| Cuartos B | **Rusia – Imperio Heleno** | Rusia, con claridad | Se cuenta, el segundo día. Es la presentación del villano: Rasputín canta, la bailarina cruza la arena antes de que nadie se mueva, y el Zeus de Candia no llega a levantarse. |
+| Cuartos B | **Rusia – Imperio Heleno** | Rusia, con claridad | Se cuenta, el segundo día. Es la presentación del villano: Rasputín canta, Pávlova cruza la arena antes de que nadie se mueva, y el Zeus de Candia no llega a levantarse. |
 | Semifinal 1 | **Francia – Rusia** | Lo deciden los jugadores | Se juega. Si Francia cayó ante el Reino Unido, Rusia gana esta semifinal y se cuenta. |
 | Semifinal 2 | **España – Japón** | Parejo | Se juega. Si España cayó, es China contra Japón, y se cuenta. |
 | Final | **Según quién llegue** | Rusia, salvo ante jugadores | Francia – España si las dos lo ganan todo. Si llega una sola, juega la final contra Rusia o contra quien eliminó a Rusia. Si no llega ninguna, gana Rusia: la tregua expira y tiene las manos libres. |
 
 ### El equipo del villano
 
-Con Rasputín y la bailarina, los titulares rusos suman más Maestría que los de Francia. Propongo además a Vrúbel, de Maestría 6, como último relevo: es idea mía. Para que Rusia dé miedo antes de que los PJ la tengan delante, conviene que la vean ganar el segundo día sin usar el banquillo.
+Con Rasputín y Pávlova, los dos de Maestría 6, los titulares rusos igualan en Maestría a los de Francia. Propongo además a Vrúbel, de Maestría 6, como último relevo: es idea mía. Para que Rusia dé miedo antes de que los PJ la tengan delante, conviene que la vean ganar el segundo día sin usar el banquillo.
 
-- **Entran:** Grigori Rasputín (música, M6), La bailarina mecánica (nombre por decidir) (danza, M6), Aleksandr Scriabin (música, M5), Henryk Sienkiewicz (literatura, M5), Anna Pávlova (danza, M5), Eliel Saarinen (arquitectura, M4).
-- **Esperan:** Serguéi Koniónkov (escultura, M4), Léon Bakst (pintura, M4), Aleksandr Blok (literatura, M4), Ígor Stravinski (música, M4), Kazimir Malévich (pintura, M3), Mijaíl Vrúbel (pintura, M6).
+- **Entran:** Grigori Rasputín (música, M6), Anna Pávlova (danza, M6), Aleksandr Scriabin (música, M5), Henryk Sienkiewicz (literatura, M5), Serguéi Koniónkov (escultura, M4), Léon Bakst (pintura, M4).
+- **Esperan:** Eliel Saarinen (arquitectura, M4), Tamara Karsávina (danza, M4), Aleksandr Blok (literatura, M4), Ígor Stravinski (música, M4), Kazimir Malévich (pintura, M3), Mijaíl Vrúbel (pintura, M6).
 
 ## La jornada
 
@@ -257,5 +257,5 @@ Con Rasputín y la bailarina, los titulares rusos suman más Maestría que los d
 - [ ] Si rige la variante dura de la tregua (el eliminado pierde el escudo esa noche).
 - [ ] Si la Conferencia aprobó la revancha que pedía Serbia y las reliquias de Fabergé.
 - [ ] Quién pintó el panorama y qué representa.
-- [ ] Nombre, origen y poderes de la bailarina rusa. Si Vrúbel entra en el banquillo ruso.
+- [ ] Qué hace exactamente Pávlova en la arena, y en qué sentido es una máquina. Si Vrúbel entra en el banquillo ruso.
 - [ ] Qué secreto dice la variación de Elgar, y de quién.
