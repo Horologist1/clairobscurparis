@@ -1,0 +1,1184 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Paris Nouveau - Belle Époque</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700;900&family=Crimson+Text:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400&display=swap');
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Crimson Text', serif;
+            background: #f4e8d0;
+            color: #1a1a1a;
+            line-height: 1.6;
+            padding: 20px;
+            display: flex;
+            gap: 20px;
+        }
+
+        /* CONTENEDOR DE NAVEGACIÓN DE FECHAS */
+        .date-navigation {
+            width: 200px;
+            background: #faf7f0;
+            border: 3px double #2c2416;
+            box-shadow: 0 0 20px rgba(0,0,0,0.2);
+            padding: 20px;
+            position: sticky;
+            top: 20px;
+            height: fit-content;
+        }
+
+        .date-navigation h3 {
+            font-family: 'Playfair Display', serif;
+            font-size: 18px;
+            font-weight: 700;
+            color: #2c2416;
+            text-align: center;
+            margin-bottom: 20px;
+            border-bottom: 2px solid #2c2416;
+            padding-bottom: 10px;
+        }
+
+        .date-list {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+
+        .date-item {
+            margin-bottom: 15px;
+        }
+
+        .date-link {
+            display: block;
+            padding: 12px 15px;
+            text-decoration: none;
+            color: #2c2416;
+            font-family: 'Crimson Text', serif;
+            font-size: 16px;
+            border: 2px solid transparent;
+            border-radius: 5px;
+            transition: all 0.3s ease;
+            text-align: center;
+            background: #f4e8d0;
+        }
+
+        .date-link:hover {
+            background: #e8d5b7;
+            border-color: #8b7355;
+            transform: translateX(5px);
+        }
+
+        .date-link.active {
+            background: #8b7355;
+            color: #faf7f0;
+            border-color: #2c2416;
+            font-weight: 600;
+        }
+
+        .date-link.active:hover {
+            background: #6b5a47;
+            transform: none;
+        }
+
+        .newspaper-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            background: #faf7f0;
+            box-shadow: 0 0 30px rgba(0,0,0,0.3);
+            padding: 40px;
+            border: 3px double #2c2416;
+            flex: 1;
+        }
+
+        /* CABECERA DEL PERIÓDICO */
+        .newspaper-header {
+            text-align: center;
+            border-bottom: 4px double #2c2416;
+            padding-bottom: 20px;
+            margin-bottom: 30px;
+        }
+
+        .ornamental-line {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 10px 0;
+        }
+
+        .ornamental-line::before,
+        .ornamental-line::after {
+            content: '';
+            flex: 1;
+            height: 2px;
+            background: linear-gradient(to right, transparent, #2c2416, transparent);
+        }
+
+        .ornamental-symbol {
+            margin: 0 15px;
+            font-size: 20px;
+            color: #8b7355;
+        }
+
+        .newspaper-title {
+            font-family: 'Playfair Display', serif;
+            font-size: 72px;
+            font-weight: 900;
+            color: #2c2416;
+            text-transform: uppercase;
+            letter-spacing: 8px;
+            margin: 15px 0;
+            text-shadow: 2px 2px 0px rgba(139, 115, 85, 0.3);
+        }
+
+        .newspaper-subtitle {
+            font-family: 'Crimson Text', serif;
+            font-size: 18px;
+            font-style: italic;
+            color: #5a4a3a;
+            letter-spacing: 2px;
+            margin-bottom: 10px;
+        }
+
+        .newspaper-date {
+            font-family: 'Crimson Text', serif;
+            font-size: 16px;
+            color: #5a4a3a;
+            margin-top: 15px;
+            letter-spacing: 1px;
+        }
+
+        /* ESTRUCTURA DEL CONTENIDO */
+        .newspaper-content {
+            display: grid;
+            grid-template-columns: 2fr 1fr;
+            gap: 30px;
+            margin-top: 30px;
+        }
+
+        /* COLUMNA IZQUIERDA */
+        .left-column {
+            display: flex;
+            flex-direction: column;
+            gap: 30px;
+        }
+
+        /* ARTÍCULO PRINCIPAL */
+        .main-article {
+            border-bottom: 3px double #2c2416;
+            padding-bottom: 25px;
+        }
+
+        .article-title {
+            font-family: 'Playfair Display', serif;
+            font-size: 42px;
+            font-weight: 700;
+            color: #2c2416;
+            line-height: 1.2;
+            margin-bottom: 10px;
+            text-align: center;
+            border-top: 2px solid #2c2416;
+            border-bottom: 2px solid #2c2416;
+            padding: 15px 0;
+        }
+
+        .article-subtitle {
+            font-family: 'Crimson Text', serif;
+            font-size: 20px;
+            font-style: italic;
+            color: #5a4a3a;
+            text-align: center;
+            margin-bottom: 20px;
+        }
+
+        .article-image {
+            width: 100%;
+            height: auto;
+            border: 3px solid #2c2416;
+            margin: 20px 0;
+            background: #d4c5b0;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-style: italic;
+            color: #5a4a3a;
+            overflow: hidden;
+        }
+
+        .main-article .article-image {
+            aspect-ratio: 16 / 9;
+            width: 100%;
+        }
+
+        .article-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+            flex: 1 1 auto;
+            min-width: 0;
+            min-height: 0;
+        }
+
+        .main-article .article-image img {
+            object-position: center 28%;
+        }
+
+        .secondary-articles .secondary-article .article-image {
+            aspect-ratio: 5 / 4;
+            margin-top: 10px;
+            width: 100%;
+        }
+
+        .secondary-articles .secondary-article .article-image img {
+            object-position: center 38%;
+        }
+
+        .article-text {
+            font-family: 'Crimson Text', serif;
+            font-size: 18px;
+            text-align: justify;
+            color: #2c2416;
+            line-height: 1.8;
+            column-count: 2;
+            column-gap: 30px;
+            hyphens: auto;
+        }
+
+        .article-text::first-letter {
+            font-size: 72px;
+            font-weight: bold;
+            float: left;
+            line-height: 0.8;
+            margin: 5px 8px 0 0;
+            font-family: 'Playfair Display', serif;
+        }
+
+        /* ARTÍCULOS SECUNDARIOS */
+        .secondary-articles {
+            display: flex;
+            flex-direction: column;
+            gap: 25px;
+        }
+
+        .secondary-article {
+            border-bottom: 2px solid #8b7355;
+            padding-bottom: 20px;
+        }
+
+        .secondary-article:last-child {
+            border-bottom: none;
+        }
+
+        .secondary-title {
+            font-family: 'Playfair Display', serif;
+            font-size: 28px;
+            font-weight: 700;
+            color: #2c2416;
+            margin-bottom: 10px;
+            border-bottom: 1px solid #2c2416;
+            padding-bottom: 5px;
+        }
+
+        .secondary-text {
+            font-family: 'Crimson Text', serif;
+            font-size: 17px;
+            text-align: justify;
+            color: #2c2416;
+            line-height: 1.7;
+        }
+
+        /* IMAGEN CUADRADA ENTRE ARTÍCULOS */
+        .square-image-container {
+            margin: 20px 0;
+        }
+
+        .square-image {
+            width: 100%;
+            aspect-ratio: 1/1;
+            border: 3px solid #2c2416;
+            background: #d4c5b0;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-style: italic;
+            color: #5a4a3a;
+            overflow: hidden;
+        }
+
+        .square-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        /* COLUMNA DERECHA */
+        .right-column {
+            border-left: 3px double #2c2416;
+            padding-left: 25px;
+        }
+
+        .sidebar-article {
+            margin-bottom: 30px;
+        }
+
+        .sidebar-title {
+            font-family: 'Playfair Display', serif;
+            font-size: 32px;
+            font-weight: 700;
+            color: #2c2416;
+            margin-bottom: 15px;
+            text-align: center;
+            border-top: 2px solid #2c2416;
+            border-bottom: 2px solid #2c2416;
+            padding: 10px 0;
+        }
+
+        .vertical-image {
+            width: 100%;
+            aspect-ratio: 9/16;
+            border: 3px solid #2c2416;
+            margin: 20px 0;
+            background: #d4c5b0;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-style: italic;
+            color: #5a4a3a;
+            overflow: hidden;
+        }
+
+        .vertical-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+        }
+
+        .vertical-image.sidebar-portrait {
+            aspect-ratio: 3 / 4;
+            max-width: 100%;
+        }
+
+        .vertical-image.sidebar-portrait img.placeholder {
+            object-position: center 30%;
+        }
+
+        .sidebar-text {
+            font-family: 'Crimson Text', serif;
+            font-size: 17px;
+            text-align: justify;
+            color: #2c2416;
+            line-height: 1.7;
+        }
+
+        /* DECORACIONES TIPOGRÁFICAS */
+        .typographic-ornament {
+            text-align: center;
+            font-size: 24px;
+            color: #8b7355;
+            margin: 20px 0;
+            letter-spacing: 10px;
+        }
+
+        /* RESPONSIVE */
+        @media (max-width: 900px) {
+            body {
+                flex-direction: column;
+            }
+
+            .date-navigation {
+                width: 100%;
+                position: static;
+                margin-bottom: 20px;
+            }
+
+            .newspaper-content {
+                grid-template-columns: 1fr;
+            }
+
+            .right-column {
+                border-left: none;
+                border-top: 3px double #2c2416;
+                padding-left: 0;
+                padding-top: 25px;
+            }
+
+            .article-text {
+                column-count: 1;
+            }
+
+            .newspaper-title {
+                font-size: 48px;
+            }
+        }
+
+        /* EFECTOS DE PAPEL ENVEJECIDO */
+        .newspaper-container::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background:
+                repeating-linear-gradient(
+                    0deg,
+                    transparent,
+                    transparent 2px,
+                    rgba(139, 115, 85, 0.03) 2px,
+                    rgba(139, 115, 85, 0.03) 4px
+                );
+            pointer-events: none;
+        }
+
+        .newspaper-container {
+            position: relative;
+        }
+
+        /* Placeholder de imagen */
+        img.placeholder {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        /* Archives photographiques : ton sépia / noir-et-blanc doux */
+        .article-image img.placeholder,
+        .vertical-image img.placeholder,
+        .secondary-articles .article-image img.placeholder {
+            filter: sepia(0.35) grayscale(0.15) contrast(1.06) brightness(0.98);
+        }
+
+        /* BOTÓN DE TRADUCCIÓN */
+        .translate-button {
+            width: 35px;
+            height: 35px;
+            background: rgba(44, 36, 22, 0.1);
+            border: 2px solid rgba(139, 115, 85, 0.3);
+            border-radius: 50%;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: all 0.3s ease;
+            font-size: 18px;
+            color: #5a4a3a;
+            margin: 10px auto;
+        }
+
+        .translate-button:hover {
+            background: rgba(139, 115, 85, 0.2);
+            border-color: #8b7355;
+            transform: scale(1.1);
+        }
+
+        .translate-button:active {
+            transform: scale(0.95);
+        }
+
+        .translate-button-container {
+            text-align: center;
+            margin: 10px 0;
+        }
+
+        /* Ocultar contenido de idioma alternativo */
+        .lang-es {
+            display: none;
+        }
+
+        body.spanish .lang-fr {
+            display: none;
+        }
+
+        body.spanish .lang-es {
+            display: block;
+        }
+
+        body.spanish .lang-es.inline {
+            display: inline;
+        }
+
+        /* ESTILOS PARA CRÓNICAS DE SOCIEDAD */
+        .society-chronicle {
+            border-top: 3px double #2c2416;
+            padding-top: 30px;
+            margin-top: 30px;
+        }
+
+        .society-chronicle-title {
+            font-family: 'Playfair Display', serif;
+            font-size: 36px;
+            font-weight: 700;
+            color: #2c2416;
+            text-align: center;
+            margin-bottom: 15px;
+            border-top: 2px solid #2c2416;
+            border-bottom: 2px solid #2c2416;
+            padding: 15px 0;
+        }
+
+        .society-note {
+            font-family: 'Crimson Text', serif;
+            font-size: 16px;
+            font-style: italic;
+            color: #5a4a3a;
+            text-align: center;
+            margin-bottom: 25px;
+        }
+
+        /* ESTILOS PARA CARTAS AL DIRECTOR */
+        .letters-section {
+            border-top: 3px double #2c2416;
+            padding-top: 30px;
+            margin-top: 30px;
+        }
+
+        .letters-section-title {
+            font-family: 'Playfair Display', serif;
+            font-size: 36px;
+            font-weight: 700;
+            color: #2c2416;
+            text-align: center;
+            margin-bottom: 15px;
+            border-top: 2px solid #2c2416;
+            border-bottom: 2px solid #2c2416;
+            padding: 15px 0;
+        }
+
+        .letter-box {
+            background-color: #f5e6d3;
+            border: 2px solid #d4c4a8;
+            padding: 25px;
+            margin-bottom: 25px;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+        }
+
+        .letter-title {
+            font-family: 'Playfair Display', serif;
+            font-size: 24px;
+            font-weight: 600;
+            color: #2c2416;
+            margin-bottom: 15px;
+            text-align: left;
+        }
+
+        .letter-content {
+            font-family: 'Crimson Text', serif;
+            font-size: 17px;
+            line-height: 1.8;
+            color: #2c2416;
+            text-align: justify;
+        }
+
+        .letter-signature {
+            font-family: 'Crimson Text', serif;
+            font-size: 18px;
+            font-weight: 600;
+            color: #2c2416;
+            text-align: right;
+            margin-top: 20px;
+            font-style: italic;
+        }
+
+        /* ESTILOS PARA COTILLEOS DE SOLTEROS */
+        .gossip-list {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+
+        .gossip-item {
+            display: flex;
+            gap: 12px;
+            padding: 12px;
+            margin-bottom: 15px;
+            background: #f4e8d0;
+            border: 1px solid #8b7355;
+            border-left: 3px solid #8b7355;
+            position: relative;
+            transition: background 0.3s ease;
+        }
+
+        .gossip-item:hover {
+            background: #e8d5b7;
+        }
+
+        .gossip-photo {
+            width: fit-content;
+            height: fit-content;
+            border: 2px solid #2c2416;
+            padding: 1px;
+            overflow: hidden;
+            flex-shrink: 0;
+            background: #d4c5b0;
+            position: relative;
+            z-index: 1;
+            display: inline-block;
+            box-sizing: border-box;
+        }
+
+        .gossip-photo img {
+            width: 70px;
+            height: auto;
+            display: block;
+            cursor: pointer;
+            transition: opacity 0.3s ease;
+            filter: sepia(0.25) grayscale(0.12) contrast(1.05);
+        }
+
+        .gossip-photo img:hover {
+            opacity: 0.8;
+        }
+
+        /* MODAL PARA IMÁGENES */
+        .image-modal {
+            display: none;
+            position: fixed;
+            z-index: 1000;
+            left: 0;
+            top: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(0, 0, 0, 0.8);
+            justify-content: center;
+            align-items: center;
+        }
+
+        .image-modal.active {
+            display: flex;
+        }
+
+        .image-modal-content {
+            position: relative;
+            max-width: 90%;
+            max-height: 90%;
+            border: 4px solid #2c2416;
+            padding: 10px;
+            background: #faf7f0;
+            box-shadow: 0 10px 50px rgba(0, 0, 0, 0.5);
+        }
+
+        .image-modal-content img {
+            max-width: 100%;
+            max-height: 80vh;
+            height: auto;
+            display: block;
+        }
+
+        .image-modal-close {
+            position: absolute;
+            top: -15px;
+            right: -15px;
+            width: 40px;
+            height: 40px;
+            background: #2c2416;
+            color: #faf7f0;
+            border: 2px solid #2c2416;
+            border-radius: 50%;
+            font-size: 24px;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: background 0.3s ease;
+        }
+
+        .image-modal-close:hover {
+            background: #8b7355;
+        }
+
+        .gossip-info {
+            flex: 1;
+        }
+
+        .gossip-name {
+            font-family: 'Playfair Display', serif;
+            font-size: 18px;
+            font-weight: 700;
+            color: #2c2416;
+            margin-bottom: 5px;
+        }
+
+        .gossip-text {
+            font-family: 'Crimson Text', serif;
+            font-size: 14px;
+            color: #2c2416;
+            line-height: 1.5;
+            font-style: italic;
+        }
+
+        .gossip-text em {
+            font-style: normal;
+            font-weight: 600;
+            color: #5a4a3a;
+        }
+
+    </style>
+</head>
+<body>
+    <!-- NAVEGACIÓN DE FECHAS -->
+    <nav class="date-navigation">
+        <p style="margin: 0 0 12px 0; text-align: center; border: 1px solid #8b7355; padding: 6px 4px;">
+            <a href="neuesberlin1.html" class="date-link" style="font-weight: bold;">
+                <span class="lang-fr">✠ Presse de Berlin</span>
+                <span class="lang-es">✠ Prensa de Berlín</span>
+            </a>
+        </p>
+        <h3 class="lang-fr">Éditions</h3>
+        <h3 class="lang-es">Ediciones</h3>
+        <ul class="date-list">
+            <li class="date-item">
+                <a href="noticias44.html" class="date-link active">
+                    <span class="lang-fr">25 Janvier 1914</span>
+                    <span class="lang-es">25 de Enero de 1914</span>
+                </a>
+            </li>
+            <li class="date-item">
+                <a href="noticias43.html" class="date-link">
+                    <span class="lang-fr">22 Janvier 1914</span>
+                    <span class="lang-es">22 de Enero de 1914</span>
+                </a>
+            </li>
+            <li class="date-item">
+                <a href="noticias42.html" class="date-link">
+                    <span class="lang-fr">21 Janvier 1914</span>
+                    <span class="lang-es">21 de Enero de 1914</span>
+                </a>
+            </li>
+            <li class="date-item">
+                <a href="noticias41.html" class="date-link">
+                    <span class="lang-fr">10 Janvier 1914</span>
+                    <span class="lang-es">10 de Enero de 1914</span>
+                </a>
+            </li>
+            <li class="date-item">
+                <a href="noticias40.html" class="date-link">
+                    <span class="lang-fr">1<sup>er</sup> Janvier 1914</span>
+                    <span class="lang-es">1 de Enero de 1914</span>
+                </a>
+            </li>
+            <li class="date-item">
+                <a href="noticias39.html" class="date-link">
+                    <span class="lang-fr">26 Novembre 1907</span>
+                    <span class="lang-es">26 de Noviembre de 1907</span>
+                </a>
+            </li>
+            <li class="date-item">
+                <a href="noticias38.html" class="date-link">
+                    <span class="lang-fr">24 Novembre 1907</span>
+                    <span class="lang-es">24 de Noviembre de 1907</span>
+                </a>
+            </li>
+            <li class="date-item">
+                <a href="noticias37.html" class="date-link">
+                    <span class="lang-fr">22 Novembre 1907</span>
+                    <span class="lang-es">22 de Noviembre de 1907</span>
+                </a>
+            </li>
+            <li class="date-item">
+                <a href="noticias36.html" class="date-link">
+                    <span class="lang-fr">20 Novembre 1907</span>
+                    <span class="lang-es">20 de Noviembre de 1907</span>
+                </a>
+            </li>
+            <li class="date-item">
+                <a href="noticias35.html" class="date-link">
+                    <span class="lang-fr">18 Novembre 1907</span>
+                    <span class="lang-es">18 de Noviembre de 1907</span>
+                </a>
+            </li>
+            <li class="date-item">
+                <a href="noticias34.html" class="date-link">
+                    <span class="lang-fr">17 Novembre 1907</span>
+                    <span class="lang-es">17 de Noviembre de 1907</span>
+                </a>
+            </li>
+            <li class="date-item">
+                <a href="noticias33.html" class="date-link">
+                    <span class="lang-fr">16 Novembre 1907</span>
+                    <span class="lang-es">16 de Noviembre de 1907</span>
+                </a>
+            </li>
+            <li class="date-item">
+                <a href="noticias32.html" class="date-link">
+                    <span class="lang-fr">16 Novembre 1905</span>
+                    <span class="lang-es">16 de Noviembre</span>
+                </a>
+            </li>
+            <li class="date-item">
+                <a href="noticias31.html" class="date-link">
+                    <span class="lang-fr">13 Novembre 1905</span>
+                    <span class="lang-es">13 de Noviembre</span>
+                </a>
+            </li>
+            <li class="date-item">
+                <a href="noticias30.html" class="date-link">
+                    <span class="lang-fr">12 Novembre 1905</span>
+                    <span class="lang-es">12 de Noviembre</span>
+                </a>
+            </li>
+            <li class="date-item">
+                <a href="noticias29.html" class="date-link">
+                    <span class="lang-fr">11 Novembre 1905</span>
+                    <span class="lang-es">11 de Noviembre</span>
+                </a>
+            </li>
+            <li class="date-item">
+                <a href="noticias28.html" class="date-link">
+                    <span class="lang-fr">10 Novembre 1905</span>
+                    <span class="lang-es">10 de Noviembre</span>
+                </a>
+            </li>
+            <li class="date-item">
+                <a href="noticias27.html" class="date-link">
+                    <span class="lang-fr">6 Novembre 1905</span>
+                    <span class="lang-es">6 de Noviembre</span>
+                </a>
+            </li>
+            <li class="date-item">
+                <a href="noticias26.html" class="date-link">
+                    <span class="lang-fr">5 Novembre 1905</span>
+                    <span class="lang-es">5 de Noviembre</span>
+                </a>
+            </li>
+            <li class="date-item">
+                <a href="noticias25.html" class="date-link">
+                    <span class="lang-fr">2 Novembre 1905</span>
+                    <span class="lang-es">2 de Noviembre</span>
+                </a>
+            </li>
+            <li class="date-item">
+                <a href="noticias22.html" class="date-link">
+                    <span class="lang-fr">1er Août 1905</span>
+                    <span class="lang-es">1 de Agosto</span>
+                </a>
+            </li>
+            <li class="date-item">
+                <a href="noticias21.html" class="date-link">
+                    <span class="lang-fr">30 Juillet 1905</span>
+                    <span class="lang-es">30 de Julio</span>
+                </a>
+            </li>
+            <li class="date-item">
+                <a href="noticias20.html" class="date-link">
+                    <span class="lang-fr">29 Juillet 1905</span>
+                    <span class="lang-es">29 de Julio</span>
+                </a>
+            </li>
+            <li class="date-item">
+                <a href="noticias19.html" class="date-link">
+                    <span class="lang-fr">28 Juillet 1905</span>
+                    <span class="lang-es">28 de Julio</span>
+                </a>
+            </li>
+            <li class="date-item">
+                <a href="noticias18.html" class="date-link">
+                    <span class="lang-fr">27 Juillet 1905</span>
+                    <span class="lang-es">27 de Julio</span>
+                </a>
+            </li>
+            <li class="date-item">
+                <a href="noticias17.html" class="date-link">
+                    <span class="lang-fr">26 Juillet 1905</span>
+                    <span class="lang-es">26 de Julio</span>
+                </a>
+            </li>
+            <li class="date-item">
+                <a href="noticias16.html" class="date-link">
+                    <span class="lang-fr">25 Juillet 1905</span>
+                    <span class="lang-es">25 de Julio</span>
+                </a>
+            </li>
+            <li class="date-item">
+                <a href="noticias15.html" class="date-link">
+                    <span class="lang-fr">24 Juillet 1905</span>
+                    <span class="lang-es">24 de Julio</span>
+                </a>
+            </li>
+            <li class="date-item">
+                <a href="noticias14.html" class="date-link">
+                    <span class="lang-fr">22 Mai 1905</span>
+                    <span class="lang-es">22 de Mayo</span>
+                </a>
+            </li>
+            <li class="date-item">
+                <a href="noticias13.html" class="date-link">
+                    <span class="lang-fr">21 Mai 1905</span>
+                    <span class="lang-es">21 de Mayo</span>
+                </a>
+            </li>
+            <li class="date-item">
+                <a href="noticias12.html" class="date-link">
+                    <span class="lang-fr">20 Mai 1905</span>
+                    <span class="lang-es">20 de Mayo</span>
+                </a>
+            </li>
+            <li class="date-item">
+                <a href="noticias11.html" class="date-link">
+                    <span class="lang-fr">19 Mai 1905</span>
+                    <span class="lang-es">19 de Mayo</span>
+                </a>
+            </li>
+            <li class="date-item">
+                <a href="noticias10.html" class="date-link">
+                    <span class="lang-fr">18 Mai 1905</span>
+                    <span class="lang-es">18 de Mayo</span>
+                </a>
+            </li>
+            <li class="date-item">
+                <a href="noticias9.html" class="date-link">
+                    <span class="lang-fr">17 Mai 1905</span>
+                    <span class="lang-es">17 de Mayo</span>
+                </a>
+            </li>
+            <li class="date-item">
+                <a href="noticias8.html" class="date-link">
+                    <span class="lang-fr">16 Mai 1905</span>
+                    <span class="lang-es">16 de Mayo</span>
+                </a>
+            </li>
+            <li class="date-item">
+                <a href="noticias7.html" class="date-link">
+                    <span class="lang-fr">15 Mai 1905</span>
+                    <span class="lang-es">15 de Mayo</span>
+                </a>
+            </li>
+            <li class="date-item">
+                <a href="noticias6.html" class="date-link">
+                    <span class="lang-fr">1 Avril 1905</span>
+                    <span class="lang-es">1 de Abril</span>
+                </a>
+            </li>
+            <li class="date-item">
+                <a href="noticias5.html" class="date-link">
+                    <span class="lang-fr">29 Mars 1905</span>
+                    <span class="lang-es">29 de Marzo</span>
+                </a>
+            </li>
+            <li class="date-item">
+                <a href="noticias4.html" class="date-link">
+                    <span class="lang-fr">28 Mars 1905</span>
+                    <span class="lang-es">28 de Marzo</span>
+                </a>
+            </li>
+            <li class="date-item">
+                <a href="noticias3.html" class="date-link">
+                    <span class="lang-fr">27 Mars 1905</span>
+                    <span class="lang-es">27 de Marzo</span>
+                </a>
+            </li>
+            <li class="date-item">
+                <a href="noticias2.html" class="date-link">
+                    <span class="lang-fr">26 Mars 1905</span>
+                    <span class="lang-es">26 de Marzo</span>
+                </a>
+            </li>
+            <li class="date-item">
+                <a href="noticias1.html" class="date-link">
+                    <span class="lang-fr">25 Mars 1905</span>
+                    <span class="lang-es">25 de Marzo</span>
+                </a>
+            </li>
+            <li class="date-item">
+                <a href="noticias.html" class="date-link">
+                    <span class="lang-fr">18 Mars 1905</span>
+                    <span class="lang-es">18 de Marzo</span>
+                </a>
+            </li>
+        </ul>
+    </nav>
+
+
+    <div class="newspaper-container">
+        <!-- CABECERA DEL PERIÓDICO -->
+        <header class="newspaper-header">
+            <div class="ornamental-line">
+                <span class="ornamental-symbol">❦</span>
+            </div>
+            <h1 class="newspaper-title">Paris Nouveau</h1>
+            <p class="newspaper-subtitle">Nouvelles du Monde des Arts et de la Belle Société</p>
+            <div class="translate-button-container">
+                <button class="translate-button" onclick="toggleLanguage()" title="Traducir / Translate">🔍</button>
+            </div>
+            <div class="ornamental-line">
+                <span class="ornamental-symbol">◆</span>
+                <span class="ornamental-symbol">◆</span>
+                <span class="ornamental-symbol">◆</span>
+            </div>
+            <p class="newspaper-date lang-fr">Dimanche, 25 Janvier 1914 — Prix: 5 Centimes</p>
+            <p class="newspaper-date lang-es">Domingo, 25 de Enero de 1914 — Precio: 5 Centimes</p>
+        </header>
+
+        <!-- CONTENIDO PRINCIPAL -->
+        <div class="newspaper-content">
+            <!-- COLUMNA IZQUIERDA -->
+            <div class="left-column">
+                <!-- ARTÍCULO PRINCIPAL -->
+                <article class="main-article">
+                    <h2 class="article-title lang-fr">« Le spectacle doit continuer »</h2>
+                    <h2 class="article-title lang-es">«El espectáculo debe continuar»</h2>
+                    <p class="article-subtitle lang-fr">Quatre individus porteurs de ceintures chargées de grenades ont tenté hier de les faire éclater au milieu du public de l'exposition de peinture, au Bois de Boulogne. Le Concile des Lumières et les forces de sécurité sont intervenus à temps : on ne compte aucun mort. Les blessés, dont deux ont perdu un membre, sont soignés à l'hôpital du Grand Papillon, et M. Méliès offre de les appareiller. L'Exposition reste ouverte</p>
+                    <p class="article-subtitle lang-es">Cuatro individuos con cinturones cargados de granadas trataron ayer de hacerlos estallar en medio del público de la exposición de pintura, en el Bosque de Bolonia. El Concilio de las Luces y las fuerzas de seguridad intervinieron a tiempo: no hay ningún muerto. Los heridos, dos de los cuales han perdido un miembro, son atendidos en el hospital del Grand Papillon, y el señor Méliès se ofrece a dotarlos de prótesis. La Exposición sigue abierta</p>
+
+                    <div class="article-image">
+                        <img src="news/grand_palais_foule_vernissage_1908.jpg" alt="La foule aux portes d'une exposition de peinture, à Paris — photographie Agence Rol, 1908 (domaine public, BnF ; elle ne représente pas la journée d'hier) — El público a las puertas de una exposición de pintura, en París; fotografía Agence Rol, 1908 (dominio público, BnF; no representa la jornada de ayer)." class="placeholder" style="object-position: center 62%;">
+                    </div>
+
+                    <div class="article-text lang-fr">
+                        <p>Paris, 24 janvier, au soir — L'Exposition mondiale des Arts a connu hier sa première journée de sang, et elle n'a pas fermé ses portes. Alors que la foule se pressait devant les toiles de l'exposition de peinture, quatre individus mêlés aux visiteurs ont tenté de faire éclater les ceintures qu'ils portaient sur eux, et que l'on a trouvées chargées de grenades. Ils n'y sont pas parvenus comme ils l'entendaient. Il n'y a pas de morts.</p>
+                        <p>On le doit à la promptitude des agents du Concile des Lumières et des forces de sécurité de la plaine. Les témoins ne s'accordent guère que sur la brièveté de la scène : des cris, un mouvement de foule, et tout était fini avant que la plupart eussent compris ce qui se passait. Le Concile n'a fait connaître ni l'identité des quatre individus, ni ce qu'ils voulaient. Il se borne à dire qu'une enquête est ouverte.</p>
+                        <p>Les blessés ont été transportés à l'hôpital du Grand Papillon. Les médecins les déclaraient tous, hier soir, dans un état stable, et assurent qu'ils se remettent de leurs blessures. Deux d'entre eux ont cependant perdu un membre.</p>
+                        <p>M. Georges Méliès, qui s'est déjà distingué dans tant d'autres disciplines que la sienne, a fait savoir qu'il offrait d'honorer ces blessés d'un membre artificiel de sa façon, semblable à celui qu'il a conçu pour M. André Lèfevre. L'offre a été transmise à l'hôpital.</p>
+                        <p>Le commissariat a annoncé dans la nuit que l'Exposition ne serait ni suspendue ni abrégée. Les palais ouvriront ce matin à neuf heures, comme chaque jour, et le calendrier ne change pas : la Lice s'ouvre cet après-midi. À ceux qui demandaient s'il était prudent d'ouvrir, on a répondu par quatre mots : « Le spectacle doit continuer. » Les visiteurs trouveront aux portes de la plaine des contrôles plus nombreux, auxquels on les prie de se prêter avec patience.</p>
+                        <p>Tard dans la soirée, il y avait encore du monde dans les allées.</p>
+                    </div>
+
+                    <div class="article-text lang-es">
+                        <p>París, 24 de enero, por la noche — La Exposición Mundial de las Artes conoció ayer su primera jornada de sangre, y no ha cerrado sus puertas. Mientras la multitud se agolpaba ante los lienzos de la exposición de pintura, cuatro individuos mezclados con los visitantes trataron de hacer estallar los cinturones que llevaban encima, y que se hallaron cargados de granadas. No lo consiguieron como pretendían. No hay muertos.</p>
+                        <p>Se debe a la rapidez de los agentes del Concilio de las Luces y de las fuerzas de seguridad de la llanura. Los testigos apenas coinciden en otra cosa que en la brevedad de la escena: unos gritos, un movimiento de la multitud, y todo había terminado antes de que la mayoría comprendiera lo que ocurría. El Concilio no ha dado a conocer ni la identidad de los cuatro individuos ni lo que querían. Se limita a decir que se ha abierto una investigación.</p>
+                        <p>Los heridos fueron trasladados al hospital del Grand Papillon. Los médicos los declaraban a todos, anoche, en estado estable, y aseguran que se recuperan de sus heridas. Dos de ellos, sin embargo, han perdido un miembro.</p>
+                        <p>El señor Georges Méliès, que ya ha destacado en tantas otras disciplinas además de la suya, ha hecho saber que se ofrece a honrar a esos heridos con un miembro artificial de su mano, semejante al que diseñó para el señor André Lèfevre. El ofrecimiento ha sido transmitido al hospital.</p>
+                        <p>El comisariado anunció durante la noche que la Exposición no se suspenderá ni se acortará. Los palacios abrirán esta mañana a las nueve, como todos los días, y el calendario no cambia: la Liza se abre esta tarde. A quienes preguntaban si era prudente abrir, se les respondió con cuatro palabras: «El espectáculo debe continuar.» Los visitantes encontrarán en las puertas de la llanura controles más numerosos, a los que se les ruega prestarse con paciencia.</p>
+                        <p>Entrada la noche, todavía había gente en los paseos.</p>
+                    </div>
+                </article>
+
+                <!-- ARTÍCULOS SECUNDARIOS -->
+                <div class="secondary-articles">
+                    <article class="secondary-article">
+                        <h3 class="secondary-title lang-fr">À Lumière, la Petite Compétition</h3>
+                        <h3 class="secondary-title lang-es">En Lumière, la Pequeña Competición</h3>
+                        <div class="article-image">
+                            <img src="news/luna_park_lac_1910.jpg" alt="Un parc de récréations parisien un jour d'affluence — carte postale, vers 1910 (domaine public ; elle ne représente pas Lumière) — Un parque de recreos parisino en un día de afluencia; tarjeta postal, hacia 1910 (dominio público; no representa Lumière)." class="placeholder" style="object-position: 45% center;">
+                        </div>
+                        <div class="secondary-text lang-fr">
+                            <p>Pendant que les nations se mesurent au Bois de Boulogne, un autre concours se tient loin des palais. La Petite Compétition artistique a pour théâtre Lumière, la cité de fantaisie que M. Lucien Nœud-Papillon a créée dans son parc de récréations.</p>
+                            <p>Lumière ne ressemble à aucun des palais de la plaine, et n'y prétend pas. C'est une ville bâtie pour le plaisir de ceux qui s'y promènent : on y entre comme dans un conte, et les familles y viennent pour la journée.</p>
+                            <p>La Petite Compétition n'engage ni frontière ni traité. On n'y dispute que l'estime des juges et celle du public, qui va d'une œuvre à l'autre sans se presser. Après la journée d'hier, plusieurs des visiteurs que nous y avons rencontrés disaient y être venus chercher précisément cela : des œuvres, et rien d'autre.</p>
+                            <p>Nous en publierons les résultats dès qu'ils seront connus.</p>
+                        </div>
+                        <div class="secondary-text lang-es">
+                            <p>Mientras las naciones se miden en el Bosque de Bolonia, otro concurso se celebra lejos de los palacios. La Pequeña Competición artística tiene por escenario Lumière, la ciudad de fantasía que el señor Lucien Nœud-Papillon ha creado en su parque de recreos.</p>
+                            <p>Lumière no se parece a ninguno de los palacios de la llanura, ni lo pretende. Es una ciudad construida para el gusto de quienes pasean por ella: se entra como en un cuento, y las familias acuden a pasar el día.</p>
+                            <p>La Pequeña Competición no compromete frontera ni tratado alguno. En ella sólo se disputa la estima de los jueces y la del público, que va de una obra a otra sin apresurarse. Después de la jornada de ayer, varios de los visitantes con quienes hablamos decían haber ido a buscar precisamente eso: obras, y nada más.</p>
+                            <p>Publicaremos los resultados en cuanto se conozcan.</p>
+                        </div>
+                    </article>
+
+                    <article class="secondary-article">
+                        <h3 class="secondary-title lang-fr">Cet après-midi, les nations face à face</h3>
+                        <h3 class="secondary-title lang-es">Esta tarde, las naciones frente a frente</h3>
+                        <div class="article-image">
+                            <img src="news/cinema_omnia_pathe_salle_1913.jpg" alt="Une salle de cinématographe parisienne avant l'entrée du public — photographie Agence Rol, vers 1913 (domaine public, BnF ; ce n'est pas l'amphithéâtre de l'Exposition) — Una sala de cinematógrafo parisina antes de la entrada del público; fotografía Agence Rol, hacia 1913 (dominio público, BnF; no es el anfiteatro de la Exposición)." class="placeholder" style="object-position: center 55%;">
+                        </div>
+                        <div class="secondary-text lang-fr">
+                            <p>La première rencontre entre nations aura lieu aujourd'hui. Elle commencera après l'heure du déjeuner, à l'amphithéâtre du cinématographe.</p>
+                            <p>Jusqu'ici, les nations exposaient ; à partir de cet après-midi, elles s'affrontent. Les Salons ont donné des favoris et des prix. La Lice donnera des vainqueurs et des vaincus, et l'on n'a pas oublié ce qui en dépend : la « Paix des Champions », ou la fin de la trêve.</p>
+                            <p>Aucune délégation n'a voulu dire, hier soir, qui elle ferait entrer en premier. Le commissariat rappelle que les places de l'amphithéâtre sont comptées, et que les abords en seront gardés.</p>
+                        </div>
+                        <div class="secondary-text lang-es">
+                            <p>El primer enfrentamiento entre naciones tendrá lugar hoy. Dará comienzo tras la hora de la comida, en el anfiteatro del cinematógrafo.</p>
+                            <p>Hasta ahora, las naciones exponían; desde esta tarde, se enfrentan. Los Salones han dado favoritos y premios. La Liza dará vencedores y vencidos, y nadie ha olvidado lo que depende de ella: la «Paz de los Campeones», o el fin de la tregua.</p>
+                            <p>Ninguna delegación quiso decir, anoche, a quién hará entrar primero. El comisariado recuerda que las plazas del anfiteatro están contadas, y que sus accesos estarán vigilados.</p>
+                        </div>
+                    </article>
+                </div>
+
+            </div>
+
+            <!-- COLUMNA DERECHA -->
+            <aside class="right-column">
+                <article class="sidebar-article">
+                    <h3 class="secondary-title lang-fr" style="font-size: 24px; text-align: left; border: none; padding: 0;">Brèves de la Semaine</h3>
+                    <h3 class="secondary-title lang-es" style="font-size: 24px; text-align: left; border: none; padding: 0;">Breves de la Semana</h3>
+                    <div class="sidebar-text lang-fr" style="font-size: 16px;">
+                        <p><strong>• Cinq dollars par jour :</strong> M. Henry Ford, constructeur d'automobiles à Détroit, paie depuis ce mois-ci cinq dollars la journée de huit heures, plus du double de ce que gagnaient ses ouvriers. Dix mille hommes se sont présentés aux grilles de l'usine pour s'y faire embaucher. Loin de s'en plaindre, d'autres industriels ont pris exemple sur lui et relevé à leur tour les salaires.</p>
+                        <p><strong>• Un volcan s'éveille au Japon :</strong> Le Sakurajima, dans la baie de Kagoshima, est entré en éruption le 12 janvier, après plus d'un siècle de repos. Un tremblement de terre a suivi, et la ville a été évacuée. Au palais japonais du Bois de Boulogne, une souscription est ouverte pour les sinistrés.</p>
+                        <p><strong>• Une ligne dans les airs :</strong> Depuis le 1<sup>er</sup> janvier, en Floride, un hydravion traverse deux fois par jour la baie de Tampa avec un passager payant. Le trajet prend vingt-trois minutes et coûte cinq dollars ; le bateau met deux heures.</p>
+                        <p><strong>• On patine au Bois :</strong> Le froid a pris les lacs du Bois de Boulogne, et le Cercle des patineurs ne désemplit pas. On y a reconnu cette semaine plusieurs danseurs des délégations du Nord, venus en voisins. Les habitués conviennent qu'ils n'avaient jamais vu patiner ainsi.</p>
+                    </div>
+                    <div class="sidebar-text lang-es" style="font-size: 16px;">
+                        <p><strong>• Cinco dólares al día:</strong> El señor Henry Ford, fabricante de automóviles en Detroit, paga desde este mes cinco dólares por la jornada de ocho horas, más del doble de lo que ganaban sus obreros. Diez mil hombres se presentaron ante las verjas de la fábrica para pedir trabajo. Lejos de quejarse, otros empresarios han tomado ejemplo y han subido a su vez los salarios.</p>
+                        <p><strong>• Un volcán despierta en Japón:</strong> El Sakurajima, en la bahía de Kagoshima, entró en erupción el 12 de enero, tras más de un siglo de reposo. Siguió un terremoto, y la ciudad ha sido evacuada. En el palacio japonés del Bosque de Bolonia se ha abierto una suscripción para los damnificados.</p>
+                        <p><strong>• Una línea por los aires:</strong> Desde el 1 de enero, en Florida, un hidroavión cruza dos veces al día la bahía de Tampa con un pasajero de pago. El trayecto dura veintitrés minutos y cuesta cinco dólares; el barco tarda dos horas.</p>
+                        <p><strong>• Se patina en el Bosque:</strong> El frío ha helado los lagos del Bosque de Bolonia, y el Círculo de Patinadores no se vacía. Esta semana se reconoció allí a varios bailarines de las delegaciones del Norte, llegados como vecinos. Los habituales convienen en que nunca habían visto patinar así.</p>
+                    </div>
+                </article>
+
+                <div class="typographic-ornament">◆ ◆ ◆</div>
+
+                <article class="sidebar-article">
+                    <h3 class="secondary-title lang-fr" style="font-size: 24px; text-align: left; border: none; padding: 0; margin-bottom: 15px;">Sommaire</h3>
+                    <h3 class="secondary-title lang-es" style="font-size: 24px; text-align: left; border: none; padding: 0; margin-bottom: 15px;">Sumario</h3>
+                    <div class="sidebar-text lang-fr" style="font-size: 15px; line-height: 1.6;">
+                        <p><strong>« Le spectacle doit continuer » :</strong><br>H. Dubois</p>
+                        <p><strong>À Lumière, la Petite Compétition :</strong><br>É. Garnier</p>
+                        <p><strong>Cet après-midi, les nations face à face :</strong><br>J.-C. Rousseau</p>
+                    </div>
+                    <div class="sidebar-text lang-es" style="font-size: 15px; line-height: 1.6;">
+                        <p><strong>«El espectáculo debe continuar» :</strong><br>H. Dubois</p>
+                        <p><strong>En Lumière, la Pequeña Competición :</strong><br>É. Garnier</p>
+                        <p><strong>Esta tarde, las naciones frente a frente :</strong><br>J.-C. Rousseau</p>
+                    </div>
+                </article>
+
+            </aside>
+        </div>
+
+    <!-- MODAL PARA IMÁGENES -->
+    <div id="imageModal" class="image-modal" onclick="closeImageModal(event)">
+        <div class="image-modal-content" onclick="event.stopPropagation()">
+            <span class="image-modal-close" onclick="closeImageModal(event)">&times;</span>
+            <img id="modalImage" src="" alt="">
+        </div>
+    </div>
+
+    <script>
+        function toggleLanguage() {
+            document.body.classList.toggle('spanish');
+
+            if (document.body.classList.contains('spanish')) {
+                localStorage.setItem('newspaperLanguage', 'es');
+            } else {
+                localStorage.setItem('newspaperLanguage', 'fr');
+            }
+        }
+
+        window.addEventListener('DOMContentLoaded', function() {
+            const savedLanguage = localStorage.getItem('newspaperLanguage');
+            if (savedLanguage === 'es') {
+                document.body.classList.add('spanish');
+            }
+        });
+
+        function openImageModal(imageSrc, imageAlt) {
+            const modal = document.getElementById('imageModal');
+            const modalImg = document.getElementById('modalImage');
+            modalImg.src = imageSrc;
+            modalImg.alt = imageAlt;
+            modal.classList.add('active');
+            document.body.style.overflow = 'hidden';
+        }
+
+        function closeImageModal(event) {
+            const modal = document.getElementById('imageModal');
+            modal.classList.remove('active');
+            document.body.style.overflow = '';
+        }
+
+        document.addEventListener('keydown', function(event) {
+            if (event.key === 'Escape') {
+                closeImageModal();
+            }
+        });
+    </script>
+</body>
+</html>
