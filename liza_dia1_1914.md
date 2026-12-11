@@ -21,11 +21,11 @@ Nueve naciones no caben en un cuadro de ocho. Propongo una ronda previa de un so
 
 **Rusia no pelea el primer día.** Se inscribió la primera y recibió la primera llave (N41). Espera al ganador de la previa: si es Serbia, tendrá que eliminar a su propia protegida a la vista de todos.
 
-**Francia y España van por mitades distintas** (decidido el 4 dic 2026). Solo se enfrentan si las dos lo ganan todo, en la final. Si España gana esta noche, tiene otro combate: la semifinal contra Japón o Suecia.
+**Francia y España van por mitades distintas** (decidido el 4 dic 2026). Solo se enfrentan si las dos lo ganan todo, en la final. Si España gana esta noche, tiene otro combate: la semifinal contra Rusia, si Rusia pasa mañana.
 
 **Rusia es el villano** (decidido el 4 dic 2026). Gana todos sus combates salvo los que juegue contra los jugadores. Rasputín combate en persona, con Maestría 6, y Anna Pávlova, también de Maestría 6, es una máquina, velocísima.
 
-**Rusia cae en la mitad de Francia.** Si las dos pasan, se cruzan en semifinales. Es propuesta mía: si prefieres a Rusia en la mitad de España, se cambian de sitio los cuartos B y D.
+**Rusia cae en la mitad de España** (decidido el 11 dic 2026). Si las dos pasan, se cruzan en semifinales: son los jugadores españoles quienes tienen delante al villano antes de la final. Francia se cruza con Japón o con Suecia.
 
 *En `liza_dia1_1914.html` este cuadro es interactivo: se pulsa quién gana cada combate y pasa de ronda.*
 
@@ -36,8 +36,8 @@ Nueve naciones no caben en un cuadro de ocho. Propongo una ronda previa de un so
 | Cuartos B | **Rusia – ganador de la previa** | Día 2 | Los Estrechos, o un combate entre amo y satélite |
 | Cuartos C | **España – China** | Día 1, noche | La Internacional contra la tradición |
 | Cuartos D | **Japón – Suecia** | Día 1, media tarde | El escudo de Suecia |
-| Semifinal 1 | **Ganador de A – ganador de B** | — | La mitad de Francia: Francia contra Rusia, si las dos pasan |
-| Semifinal 2 | **Ganador de C – ganador de D** | — | La mitad de España: España contra Japón o Suecia; o China contra Japón |
+| Semifinal 1 | **Ganador de A – ganador de D** | — | La mitad de Francia: Francia contra Japón o Suecia |
+| Semifinal 2 | **Ganador de C – ganador de B** | — | La mitad de España: España contra Rusia, si las dos pasan |
 | Final | **Ganador de 1 – ganador de 2** | El último combate | Paz de los Campeones o manos libres. Francia y España solo pueden verse aquí |
 
 ## Previsión de resultados
@@ -51,9 +51,9 @@ Los combates sin jugadores tienen el resultado puesto. Los de Francia y España 
 | Cuartos A | **Francia – Reino Unido** | Francia, 60/40 | Se juega. El riesgo es Chaplin, el único británico de Maestría 6, que entra con el primer relevo; después, Elgar y, si entra, Holst. |
 | Cuartos C | **España – China** | Igualado; algo mejor España | Se juega. Lo inclina Gaudí; lo complica el sello de Wu Changshuo. |
 | Cuartos B | **Rusia – Imperio Heleno** | Rusia, con claridad | Se cuenta, el segundo día. Es la presentación del villano: Rasputín canta, Pávlova cruza la arena antes de que nadie se mueva, y el Zeus de Candia no llega a levantarse. |
-| Semifinal 1 | **Francia – Rusia** | Lo deciden los jugadores | Se juega. Si Francia cayó ante el Reino Unido, Rusia gana esta semifinal y se cuenta. |
-| Semifinal 2 | **España – Japón** | Parejo | Se juega. Si España cayó, es China contra Japón, y se cuenta. |
-| Final | **Según quién llegue** | Rusia, salvo ante jugadores | Francia – España si las dos lo ganan todo. Si llega una sola, juega la final contra Rusia o contra quien eliminó a Rusia. Si no llega ninguna, gana Rusia: la tregua expira y tiene las manos libres. |
+| Semifinal 1 | **Francia – Japón** | Parejo | Se juega. Si Francia cayó, es el Reino Unido contra Japón, y se cuenta. |
+| Semifinal 2 | **España – Rusia** | Lo deciden los jugadores | Se juega. Si España cayó ante China, Rusia gana esta semifinal y se cuenta. |
+| Final | **Según quién llegue** | Rusia, salvo ante jugadores | Francia – España si las dos lo ganan todo: para eso España tiene que haber eliminado a Rusia. Si llega solo Francia, juega la final contra Rusia. Si llega solo España, ya ha eliminado a Rusia y juega contra quien salga de la otra mitad. Si no llega ninguna, gana Rusia: la tregua expira y tiene las manos libres. |
 
 ### El equipo del villano
 
@@ -111,14 +111,14 @@ Con Rasputín y Pávlova, los dos de Maestría 6, los titulares rusos igualan en
 
 **Resultado propuesto.** Gana Japón, por poco y tarde: Suecia aguanta hasta su último reemplazante porque Lagerlöf saca a los heridos en vez de pelear. Si prefieres que Suecia siga viva, basta con que Kusunoki, que nunca huye, cargue solo contra la logia.
 
-- **Si gana Japón.** Elimina a una nación del bloque de la paz, y Londres, su aliado, tiene que explicarlo. Suecia queda sin escudo si la tregua es dura: los PJ pueden pelear esa regla antes del combate, no después. Japón espera en semifinales al ganador de España y China.
-- **Si gana Suecia.** Una semana más de escudo, y una semifinal contra España o contra China. A Rusia solo podría encontrarla en la final. En Tokio alguien tendrá que responder.
+- **Si gana Japón.** Elimina a una nación del bloque de la paz, y Londres, su aliado, tiene que explicarlo. Suecia queda sin escudo si la tregua es dura: los PJ pueden pelear esa regla antes del combate, no después. Japón espera en semifinales al ganador de Francia y el Reino Unido.
+- **Si gana Suecia.** Una semana más de escudo, y una semifinal contra Francia o contra el Reino Unido. A Rusia solo podría encontrarla en la final. En Tokio alguien tendrá que responder.
 
 **Lo que deja para los PJ.**
 
 - A Rusia le conviene que Suecia caiga hoy. Un campeón sueco amanece enfermo: pigmentos, comida, una reliquia que no debería tener.
 - Hilma af Klint está en la grada con sus cuadros sin enseñar. Si Suecia va perdiendo, alguien le pedirá que entre.
-- Si Japón pasa y España también, la semifinal es de los jugadores españoles: lo que Japón enseñe hoy es lo que tendrán enfrente.
+- Si Japón pasa y Francia también, la semifinal es de los jugadores franceses: lo que Japón enseñe hoy es lo que tendrán enfrente.
 
 ---
 
@@ -176,7 +176,7 @@ Con Rasputín y Pávlova, los dos de Maestría 6, los titulares rusos igualan en
 
 ### Después
 
-- **Si gana Francia.** Semifinal contra Rusia, si Rusia pasa mañana; si no, contra el Imperio Heleno o contra Serbia. Londres se queda de espectador, y con un cuaderno lleno.
+- **Si gana Francia.** Semifinal contra quien haya ganado esta tarde, Japón o Suecia. A Rusia y a España solo las encuentra en la final. Londres se queda de espectador, y con un cuaderno lleno.
 - **Si gana el Reino Unido.** La anfitriona, fuera el primer día. Los PJ dejan de ser campeones y siguen siendo anfitriones, policía y diplomáticos: la paz depende ahora de equipos ajenos. Chaplin, si ha llegado, es la estrella de la noche.
 
 ### Lo que puede torcerse
@@ -241,8 +241,8 @@ Con Rasputín y Pávlova, los dos de Maestría 6, los titulares rusos igualan en
 
 ### Después
 
-- **Si gana España.** Tiene otro combate: la semifinal contra el ganador de Japón y Suecia. A Francia solo la encuentra en la final, si las dos lo ganan todo. China queda fuera y libre: Rusia la corteja esa misma noche, y su reclamación en la Restitución sube de tono.
-- **Si gana China.** Semifinal contra Japón, si Japón ha pasado: el duelo que China vino a buscar. Los PJ españoles dejan la arena; a la España de la Internacional le quedan la arquitectura, que ya ganó, y los Salones.
+- **Si gana España.** Tiene otro combate: la semifinal contra Rusia, si Rusia pasa mañana; si no, contra el Imperio Heleno o contra Serbia. A Francia solo la encuentra en la final, si las dos lo ganan todo. China queda fuera y libre: Rusia la corteja esa misma noche, y su reclamación en la Restitución sube de tono.
+- **Si gana China.** Semifinal contra Rusia, de quien pasa por aliada: ahí se verá si es su comparsa. Los PJ españoles dejan la arena; a la España de la Internacional le quedan la arquitectura, que ya ganó, y los Salones.
 
 ### Lo que puede torcerse
 
