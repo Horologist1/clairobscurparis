@@ -5,7 +5,7 @@
 ## Cómo leerlo
 
 - **Qué es canon** (N41). Cada encuentro enfrenta a dos naciones, seis contra seis. Cada una inscribe doce campeones: seis entran y seis esperan. En cuanto cae un contendiente, entra un reemplazante de su nación, y así hasta que un bando no tiene a quién hacer entrar. La Liza empieza cuando acaba la Exposición.
-- **La rotonda** (N40, N41). Un panorama de ciento veinte metros por quince, pintado por maestros de países neutrales. Dentro, el mundo pintado es real y las heridas son «de pintura»: duelen y dejan fuera de combate, pero no matan mientras el lienzo aguante. La rotonda no figura en ningún plano.
+- **La rotonda** (N40, N41). Un panorama de ciento veinte metros por quince, pintado por maestros de países neutrales. Dentro, el mundo pintado es real y las heridas son «de pintura»: duelen y dejan fuera de combate, pero no matan mientras el lienzo aguante. La rotonda no figuraba en ningún plano: es el anfiteatro del cinematógrafo (N44). El primer día es el domingo 25 de enero.
 - **Qué propongo yo.** El cuadro, el orden de los combates, las horas, lo que pasa en cada uno y lo que puede torcerse. Nada de eso está validado.
 - **Las fichas** salen de `equipos_1914.html`: Maestría, atributos (Vigor, Coordinación, Ingenio, Gracia y Sagacidad), rango de Arte y lo que cada uno hace en la arena. Las alineaciones son las de esa propuesta; el orden de los reemplazantes es el orden en que entran.
 - **Qué se juega en mesa** (decidido el 4 dic 2026). Solo son largos los combates de Francia y de España, que tienen jugadores. Los demás se cuentan: aquí van en una tarjeta, con un resultado propuesto y lo que dejan.
@@ -17,7 +17,7 @@ Nueve naciones no caben en un cuadro de ocho. Propongo una ronda previa de un so
 
 **El primer día hay cuatro combates:** dos se cuentan (la previa y Japón contra Suecia) y dos se juegan (Francia y España).
 
-**La previa es Imperio Heleno contra Serbia.** El sorteo de los emplazamientos ya puso sus palacios pared con pared (N41); el de la Liza los junta otra vez. Macedonia se decide antes de comer, el primer día.
+**La previa es Imperio Heleno contra Serbia.** El sorteo de los emplazamientos ya puso sus palacios pared con pared (N41); el de la Liza los junta otra vez. Macedonia se decide nada más comer, el primer día: es el combate que anunció el periódico (N44).
 
 **Rusia no pelea el primer día.** Se inscribió la primera y recibió la primera llave (N41). Espera al ganador de la previa: si es Serbia, tendrá que eliminar a su propia protegida a la vista de todos.
 
@@ -27,16 +27,18 @@ Nueve naciones no caben en un cuadro de ocho. Propongo una ronda previa de un so
 
 **Rusia cae en la mitad de Francia.** Si las dos pasan, se cruzan en semifinales. Es propuesta mía: si prefieres a Rusia en la mitad de España, se cambian de sitio los cuartos B y D.
 
+*En `liza_dia1_1914.html` este cuadro es interactivo: se pulsa quién gana cada combate y pasa de ronda.*
+
 | Ronda | Combate | Cuándo | Qué se juega |
 | --- | --- | --- | --- |
-| Previa | **Imperio Heleno – Serbia** | Día 1, mañana | Macedonia |
-| Cuartos A | **Francia – Reino Unido** | Día 1, tarde | La anfitriona, ante su aliada recelosa |
+| Previa | **Imperio Heleno – Serbia** | Día 1, tras la comida | Macedonia |
+| Cuartos A | **Francia – Reino Unido** | Día 1, al anochecer | La anfitriona, ante su aliada recelosa |
 | Cuartos B | **Rusia – ganador de la previa** | Día 2 | Los Estrechos, o un combate entre amo y satélite |
 | Cuartos C | **España – China** | Día 1, noche | La Internacional contra la tradición |
-| Cuartos D | **Japón – Suecia** | Día 1, mediodía | El escudo de Suecia |
+| Cuartos D | **Japón – Suecia** | Día 1, media tarde | El escudo de Suecia |
 | Semifinal 1 | **Ganador de A – ganador de B** | — | La mitad de Francia: Francia contra Rusia, si las dos pasan |
 | Semifinal 2 | **Ganador de C – ganador de D** | — | La mitad de España: España contra Japón o Suecia; o China contra Japón |
-| Final | **Ganador de 1 – ganador de 2** | Finales de julio | Paz de los Campeones o manos libres. Francia y España solo pueden verse aquí |
+| Final | **Ganador de 1 – ganador de 2** | El último combate | Paz de los Campeones o manos libres. Francia y España solo pueden verse aquí |
 
 ## Previsión de resultados
 
@@ -46,7 +48,7 @@ Los combates sin jugadores tienen el resultado puesto. Los de Francia y España 
 | --- | --- | --- | --- |
 | Previa | **Imperio Heleno – Serbia** | Imperio Heleno | Se cuenta. Cuatro titulares de Maestría 5 contra uno. |
 | Cuartos D | **Japón – Suecia** | Japón, por poco | Se cuenta. Igualados en titulares; el banquillo japonés es más hondo. |
-| Cuartos A | **Francia – Reino Unido** | Francia, 60/40 | Se juega. El riesgo es Elgar y, si entra, Holst. |
+| Cuartos A | **Francia – Reino Unido** | Francia, 60/40 | Se juega. El riesgo es Chaplin, el único británico de Maestría 6, que entra con el primer relevo; después, Elgar y, si entra, Holst. |
 | Cuartos C | **España – China** | Igualado; algo mejor España | Se juega. Lo inclina Gaudí; lo complica el sello de Wu Changshuo. |
 | Cuartos B | **Rusia – Imperio Heleno** | Rusia, con claridad | Se cuenta, el segundo día. Es la presentación del villano: Rasputín canta, Pávlova cruza la arena antes de que nadie se mueva, y el Zeus de Candia no llega a levantarse. |
 | Semifinal 1 | **Francia – Rusia** | Lo deciden los jugadores | Se juega. Si Francia cayó ante el Reino Unido, Rusia gana esta semifinal y se cuenta. |
@@ -62,13 +64,13 @@ Con Rasputín y Pávlova, los dos de Maestría 6, los titulares rusos igualan en
 
 ## La jornada
 
-- **Apertura.** Metaxás proclama la *ekecheiria* desde el centro de la arena; Coubertin lee la regla de oro, «nadie muere en la arena», y los árbitros americanos leen su texto de imparcialidad (partida). Jaurès está en el palco. La rotonda se enseña al público por primera vez.
+- **Apertura.** Metaxás proclama la *ekecheiria* desde el centro de la arena; Coubertin lee la regla de oro, «nadie muere en la arena», y los árbitros americanos leen su texto de imparcialidad (partida). Jaurès está en el palco. El anfiteatro del cinematógrafo se enseña al público por primera vez.
 - **Entre combates.** Los pintores neutrales restauran el panorama: lo que un campeón añadió o borró se deshace, salvo lo que lleve el sello de Wu Changshuo o el cuadrado de Malévich, que no juegan hoy.
 - **En las gradas.** Todas las delegaciones miran y toman notas. Bogdanović filma todos los combates desde la grada serbia, y Rusia, que no pelea hoy, es la que mejor ve.
 
 ---
 
-## Previa · mañana · se cuenta: Imperio Heleno – Serbia
+## Previa · tras la comida · se cuenta: Imperio Heleno – Serbia
 
 **Qué se juega.** Macedonia. El que gana la tiene por sentencia arbitral, depositada en La Haya; el que pierde queda fuera el primer día.
 
@@ -94,7 +96,7 @@ Con Rasputín y Pávlova, los dos de Maestría 6, los titulares rusos igualan en
 
 ---
 
-## Cuartos D · mediodía · se cuenta: Japón – Suecia
+## Cuartos D · media tarde · se cuenta: Japón – Suecia
 
 **Qué se juega.** El escudo de Suecia. Si rige la variante dura de la tregua, la nación eliminada deja de estar protegida esa misma noche, y las Åland apuntan a Estocolmo.
 
@@ -120,11 +122,11 @@ Con Rasputín y Pávlova, los dos de Maestría 6, los titulares rusos igualan en
 
 ---
 
-## Cuartos A · tarde · se juega: Francia – Reino Unido
+## Cuartos A · al anochecer · se juega: Francia – Reino Unido
 
 **Qué se juega.** Ningún territorio. Las dos quieren lo mismo, que no gane Rusia, y una de las dos se va a casa esta noche. Para Francia, caer el primer día en su propia casa arrastra al Gobierno de Jaurès y al prestigio de Cléa.
 
-- **Favorito.** Francia, por poco, y juega en casa. El Reino Unido trae una alineación de consagrados, tres de ellos de Maestría 5.
+- **Favorito.** Francia, por poco, y juega en casa. El Reino Unido trae una alineación de consagrados, tres de ellos de Maestría 5, y guarda en el banquillo a Chaplin, de Maestría 6.
 - **Cómo juega el Reino Unido.** Lutyens ordena el terreno en avenidas que obligan a avanzar por donde él quiere. Kipling llama a la selva: lobos, una pantera, la Ley. Elgar retrata al rival en una variación, y la música dice su secreto. El estanque de Waterhouse invita a entrar.
 - **A qué viene Londres.** A competir y a vigilar. Le basta con que gane cualquiera que no sea Rusia, y desconfía de las naciones gobernadas por artistas. En la grada, alguien anota lo que hace cada Maestro francés.
 
@@ -157,7 +159,7 @@ Con Rasputín y Pávlova, los dos de Maestría 6, los titulares rusos igualan en
 | Titular | **John William Waterhouse** | Pintura | 5 | Vig 3 Coo 5 Ing 5 Gra 5 Sag 6 · Arte 6 | Sus lienzos son aguas quietas con alguien dentro. Añade al panorama un estanque, una barca, unas ninfas: quien se acerca es invitado a entrar y no quiere salir. |
 | Titular | **George Frampton** | Escultura | 4 | Vig 3 Coo 5 Ing 3 Gra 4 Sag 3 · Arte 5 | Gólem: Peter Pan (Vitalidad 4; +6 burlando y esquivando). Habla con cualquier estatua: saben lo que han visto, aunque lo entiendan despacio. |
 | Titular | **Maud Allan** | Danza | 4 | Vig 3 Coo 5 Ing 3 Gra 5 Sag 2 · Arte 6 | Infunde deseo y espanto a quien mira (social, maniobra +1): el rival la sigue o se va. Baila para ganar una especialidad por escena. |
-| Relevo 1 | **Charlie Chaplin** | Cine | 3 | Vig 3 Coo 5 Ing 3 Gra 4 Sag 2 · Arte 5 | En su película nada le acierta: cae, resbala y es el otro quien acaba en el suelo. Daño a la Voluntad por puro ridículo. |
+| Relevo 1 | **Charlie Chaplin** | Cine | 6 | Vig 3 Coo 5 Ing 3 Gra 4 Sag 2 · Arte 6 | El único británico de Maestría 6. En su película nada le acierta: cae, resbala y es el otro quien acaba en el suelo. Daño a la Voluntad por puro ridículo. |
 | Relevo 2 | **Charles Rennie Mackintosh** | Arquitectura | 4 | Vig 2 Coo 5 Ing 4 Gra 3 Sag 4 · Arte 6 | Rejas, rosas y verticales: encierra al rival en una habitación blanca cuatro veces mayor por dentro. Su sala lanza una tirada social permanente de sosiego. |
 | Relevo 3 | **H. G. Wells** | Literatura | 4 | Vig 2 Coo 3 Ing 5 Gra 4 Sag 4 · Arte 6 | Nombra máquinas que aún no existen: un trípode, un rayo de calor. Duran una escena y asustan más de lo que hieren (daño a la Voluntad). |
 | Relevo 4 | **Gustav Holst** | Música | 3 | Vig 2 Coo 4 Ing 5 Gra 3 Sag 3 · Arte 5 | Un 5/4 implacable al que todo obedece: quien lo oye marcha. Emoción fija: pavor de guerra. Es la pieza más temida del Salón de Música. |
@@ -169,6 +171,7 @@ Con Rasputín y Pávlova, los dos de Maestría 6, los titulares rusos igualan en
 - **La variación.** Elgar toca a un PJ. Quien lo oye sabe algo de él que no sabía. Decide tú qué secreto, y quién más estaba escuchando.
 - **El estanque.** Waterhouse pinta agua quieta con alguien dentro. Quien se acerca es invitado a entrar, y no quiere salir.
 - **Peter Pan y las estatuas.** El gólem de Frampton habla con cualquier estatua. Si Rodin está en la arena, sus gólems contestan, y saben lo que han visto.
+- **El vagabundo.** En cuanto cae el primer británico entra Chaplin, de Maestría 6. En su película nada le acierta, y el que lo persigue acaba en el suelo, delante de todo el anfiteatro.
 - **«Marte».** Si cae Elgar entra Holst: un cinco por cuatro al que todo obedece. Quien lo oye, marcha. Es la pieza más temida del Salón de Música.
 
 ### Después
